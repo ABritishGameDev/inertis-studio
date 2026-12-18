@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "id": "nodetrace",
+      "name": "Inertis NodeTrace",
+      "platform": "Windows",
+      "status": "In development",
+      "page": "/#/software/nodetrace",
+      "downloadPage": "/#/software/nodetrace/download",
+      "available": false,
+      "release": null
+    },
+    {
+      "id": "voice-studio",
+      "name": "Inertis Voice Studio",
+      "platform": "Windows",
+      "status": "In development",
+      "page": "/#/software/voice-studio",
+      "downloadPage": "/#/software/voice-studio/download",
+      "available": false,
+      "release": null
+    },
+    {
+      "id": "creator-suite",
+      "name": "Inertis Creator Suite",
+      "platform": "Windows",
+      "status": "Private preview",
+      "page": "/create/",
+      "downloadPage": "/create/download/",
+      "available": false,
+      "release": null
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>Inertis Discovery</title><style>/* Scoped blueprint-inspired presentation UI; no external fonts, assets, or analytics. */
+.inertis-discovery {
+  --d-bg:#080f1b;--d-panel:#121f33;--d-border:#304961;--d-text:#f4f7fa;--d-muted:#b7cbdc;--d-cyan:#64e6ff;--d-link:#9cefff;
+  color:var(--d-text);background-color:var(--d-bg);
+  background-image:linear-gradient(90deg,#41728b16 1px,transparent 1px),linear-gradient(#41728b16 1px,transparent 1px);
+  background-size:38px 38px;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  min-height:100dvh;display:flex;flex-direction:column;line-height:1.5;text-align:left;box-sizing:border-box;
+}
+.inertis-discovery *,.inertis-discovery *::before,.inertis-discovery *::after{box-sizing:border-box}
+.inertis-discovery button,.inertis-discovery input{font:inherit}
+.inertis-discovery button{cursor:pointer;border:1px solid var(--d-border);border-radius:7px;background:var(--d-panel);color:var(--d-text);padding:10px 14px;min-height:44px}
+.inertis-discovery button:hover:not(:disabled){border-color:var(--d-cyan);color:var(--d-link)}
+.inertis-discovery button:disabled{cursor:default;opacity:.5}
+.inertis-discovery button:focus-visible,.inertis-discovery input:focus-visible,.inertis-discovery summary:focus-visible{outline:3px solid var(--d-cyan);outline-offset:3px}
+.inertis-discovery .d-appbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px clamp(20px,4vw,64px);border-bottom:1px solid var(--d-border);background:#0b1423}
+.inertis-discovery .d-brand{display:flex;align-items:center;gap:13px;min-width:0}
+.inertis-discovery .d-mark{width:36px;height:36px;border:1px solid var(--d-cyan);color:var(--d-cyan);display:grid;place-items:center;border-radius:6px;font-family:monospace;font-weight:700}
+.inertis-discovery .d-brand strong{font-size:1.04rem;letter-spacing:.02em;display:block}
+.inertis-discovery .d-brand span:not(.d-mark){color:var(--d-muted);font-size:.8rem}
+.inertis-discovery .d-tools{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.inertis-discovery .d-layout{display:grid;grid-template-columns:minmax(200px,250px) minmax(0,1fr);flex:1}
+.inertis-discovery .d-index{background:#0b1423d9;border-right:1px solid var(--d-border);padding:24px 14px;max-height:calc(100dvh - 140px);overflow:auto}
+.inertis-discovery .d-index h2{font-size:.8rem;margin:0 8px 12px;color:var(--d-muted);text-transform:uppercase;letter-spacing:.12em}
+.inertis-discovery .d-index button{display:grid;grid-template-columns:2.2rem 1fr;gap:3px;text-align:left;width:100%;margin:0 0 5px;background:transparent;border-color:transparent;font-size:.87rem}
+.inertis-discovery .d-index button[aria-current="step"]{border-color:var(--d-cyan);background:#163449}
+.inertis-discovery .d-index button span{font-family:monospace;color:var(--d-muted)}
+.inertis-discovery .d-main{padding:clamp(24px,4vw,60px);min-width:0;max-width:1500px;width:100%;margin:auto;align-self:start}
+.inertis-discovery .d-kicker{color:var(--d-cyan);font-size:.84rem;font-family:monospace;letter-spacing:.065em}
+.inertis-discovery h1{font-size:clamp(2rem,4.2vw,4rem);line-height:1.08;letter-spacing:-.04em;margin:12px 0 18px;max-width:23ch}
+.inertis-discovery .d-intro{font-size:clamp(1.04rem,1.5vw,1.25rem);color:var(--d-muted);max-width:75ch;margin:0 0 24px}
+.inertis-discovery .d-cards,.inertis-discovery .d-choices,.inertis-discovery .d-images,.inertis-discovery .d-prompts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:13px;margin:14px 0 22px}
+.inertis-discovery .d-card,.inertis-discovery .d-prompt,.inertis-discovery figure{border:1px solid var(--d-border);border-radius:9px;overflow:hidden;background:#122035;margin:0}
+.inertis-discovery .d-card{padding:0!important;text-align:left;width:100%;color:inherit}
+.inertis-discovery .d-card h2{background:#1a3850;border-bottom:1px solid var(--d-border);font-size:1rem;padding:13px 16px;margin:0;color:var(--d-link)}
+.inertis-discovery .d-card p{padding:16px;margin:0;color:var(--d-muted)}
+.inertis-discovery .d-choices button[aria-pressed=true],.inertis-discovery .d-prompt button[aria-pressed=true]{border-color:var(--d-cyan);background:#173f55;color:#e3fbff;box-shadow:inset 0 0 0 1px var(--d-cyan)}
+.inertis-discovery .d-prompt{padding:17px}
+.inertis-discovery .d-prompt h2{font-size:1.1rem;color:var(--d-link);margin:0 0 10px}
+.inertis-discovery .d-prompt button{width:100%;margin:4px 0;text-align:left}
+.inertis-discovery .d-images{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.inertis-discovery figure img{display:block;width:100%;height:auto}
+.inertis-discovery figcaption{font-size:.84rem;color:var(--d-muted);padding:11px 14px}
+.inertis-discovery .d-foot{color:var(--d-link);font-weight:600;padding:12px 15px;border-left:3px solid var(--d-cyan);background:#142335}
+.inertis-discovery .d-actions{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.inertis-discovery .d-actions button,.inertis-discovery .d-next{background:var(--d-cyan);color:#07151c;font-weight:700;border-color:var(--d-cyan)}
+.inertis-discovery .d-actions button:hover,.inertis-discovery .d-next:hover:not(:disabled){background:#abf3ff;color:#07151c}
+.inertis-discovery .d-notes{padding:16px;border:1px dashed #597789;border-radius:8px;color:var(--d-muted);margin-top:24px;background:#0b1423}
+.inertis-discovery .d-notes h2{font-size:1rem;margin:0 0 8px;color:var(--d-text)}
+.inertis-discovery .d-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px clamp(20px,4vw,64px);background:#0b1423;border-top:1px solid var(--d-border)}
+.inertis-discovery .d-bottom div{text-align:center;color:var(--d-muted);font-size:.85rem}
+.inertis-discovery .d-status{padding:10px 20px;color:var(--d-muted);border-bottom:1px solid var(--d-border);font-size:.86rem;margin:0}
+.inertis-discovery .d-status:empty{display:none}
+.inertis-discovery .d-status[data-error=true]{color:#ffb4b4}
+.inertis-discovery .d-confirm{padding:20px;max-width:460px;width:calc(100% - 34px);border:1px solid var(--d-border);border-radius:10px;color:var(--d-text);background:var(--d-bg)}
+.inertis-discovery .d-confirm::backdrop{background:#000a}
+.inertis-discovery .d-confirm div{display:flex;gap:10px;justify-content:flex-end}
+.inertis-discovery.d-present .d-index{display:none}
+.inertis-discovery.d-present .d-layout{display:block}
+.inertis-discovery.d-present .d-main{max-width:1450px}
+.inertis-discovery.d-present .d-appbar .d-present-hide{display:none}
+.inertis-discovery.d-present .d-notes{display:none}
+.inertis-discovery:fullscreen{overflow:auto}
+@media(max-width:820px){.inertis-discovery .d-layout{display:block}.inertis-discovery .d-index{max-height:160px;border-right:0;border-bottom:1px solid var(--d-border);padding:12px;display:flex;overflow:auto;gap:6px}.inertis-discovery .d-index h2{display:none}.inertis-discovery .d-index button{min-width:144px;max-width:170px;margin:0;font-size:.78rem;grid-template-columns:1.7rem 1fr}.inertis-discovery .d-appbar{align-items:flex-start;flex-direction:column}.inertis-discovery .d-tools{justify-content:flex-start}}
+@media(max-width:420px){.inertis-discovery .d-appbar,.inertis-discovery .d-bottom{padding:12px}.inertis-discovery .d-main{padding:18px}.inertis-discovery .d-bottom div{font-size:.76rem}.inertis-discovery button{font-size:.86rem}}
+@media(prefers-reduced-motion:reduce){.inertis-discovery *, .inertis-discovery *::before, .inertis-discovery *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body style="margin:0"><div id="discovery"></div><script>/** Public-safe starter data; private presenter content must never be committed. */
+const STARTER_DECK = {
+  schemaVersion: 1,
+  title: 'Creative Discovery',
+  presenter: '',
+  panels: [
+    { title: 'Discover what you could create', group: 'Welcome', intro: 'Start with a conversation, explore an interest or try a small creative activity.', cards: [{title:'Explore',text:'Find out what you enjoy.'},{title:'Create',text:'Try an idea at your own pace.'},{title:'Reflect',text:'Notice what worked and choose a next step.'}], notes: 'Offer the learner the choice to chat, watch, or explore. This is not an assessment.' },
+    { title: 'What do you enjoy?', group: 'Interests', intro: 'Pick any interests you like, or skip this panel.', choices: ['Games','Art','Coding','Robots','Stories','Film','Music','Building things'], notes: 'Invite choices without requiring personal information.' },
+    { title: 'Choose a project', group: 'Ideas', intro: 'These are suggestions, not a fixed lesson plan.', cards: [{title:'Make a game',text:'Invent a small challenge.'},{title:'Build a world',text:'Imagine a place to explore.'},{title:'Tell a story',text:'Create a character or animation.'},{title:'Build a system',text:'Solve a puzzle or design a robot.'}] },
+    { title: 'Invent a game', group: 'Activity', intro: 'An optional activity with no timer or coding skills required.', prompts: [{title:'Where?',choices:['Space station','Forest','Underwater city','Your own idea']},{title:'Who?',choices:['Robot','Explorer','Animal','Your own idea']},{title:'What?',choices:['Collect things','Solve a mystery','Build something','Your own idea']}] },
+    { title: 'How do you like to learn?', group: 'Preferences', intro: 'Choose what feels comfortable, or come back later.', choices: ['Watch first','Try together','Experiment','Talk or type','Take breaks','Change the plan'], notes: 'Ask what would help today. Do not collect medical or diagnostic information.' },
+    { title: 'Your first step', group: 'Next step', intro: 'You do not need a finished idea. Choose one small step whenever you are ready.', cards: [{title:'Imagine',text:'Think of a project.'},{title:'Plan',text:'Choose one thing it needs to do.'},{title:'Build',text:'Try a tiny version.'},{title:'Test and improve',text:'See what happens and change one thing.'}] }
+  ]
+};
+
+const MAX_TEXT = 12000;
+function str(v, field, optional = false) {
+  if (optional && v == null) return '';
+  if (typeof v !== 'string' || v.length > MAX_TEXT || (!optional && !v.trim())) throw new Error('Invalid ' + field);
+  return v;
+}
+function arr(v, field, max = 40) {
+  if (v == null) return [];
+  if (!Array.isArray(v) || v.length > max) throw new Error('Invalid ' + field);
+  return v;
+}
+function image(v) {
+  if (typeof v !== 'string' || v.length > 4_000_000 || !/^data:image\/(?:png|jpeg|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(v)) throw new Error('Only embedded PNG, JPEG or WebP images are allowed.');
+  return v;
+}
+/** Parse only plain text and embedded raster images. Never fetch URLs or inject HTML. */
+function validateDeck(d) {
+  if (!d || d.schemaVersion !== 1 || !Array.isArray(d.panels) || !d.panels.length || d.panels.length > 60) throw new Error('Choose a valid Discovery session pack (schema version 1).');
+  const count = d.panels.length;
+  return {
+    schemaVersion: 1, title: str(d.title, 'deck title'), presenter: str(d.presenter, 'presenter', true),
+    panels: d.panels.map((p,i) => {
+      if (!p || typeof p !== 'object') throw new Error('Invalid panel ' + (i+1));
+      return {
+        title: str(p.title,'panel title'), group: str(p.group,'panel group',true),
+        intro: str(p.intro,'panel introduction',true), notes: str(p.notes,'presenter notes',true),
+        footer: str(p.footer,'panel footer',true),
+        cards: arr(p.cards,'cards').map(c => {
+          const card = {title:str(c.title,'card title'),text:str(c.text,'card text',true)};
+          if (c.target != null) {
+            if (!Number.isInteger(c.target) || c.target < 0 || c.target >= count) throw new Error('Invalid panel link');
+            card.target = c.target;
+          }
+          return card;
+        }),
+        choices: arr(p.choices,'choices').map(c=>str(c,'choice')),
+        prompts: arr(p.prompts,'prompts',10).map(x=>({title:str(x.title,'prompt'),choices:arr(x.choices,'prompt choices').map(c=>str(c,'choice'))})),
+        images: arr(p.images,'images',8).map(x=>({src:image(x.src),alt:str(x.alt,'image alternative'),caption:str(x.caption,'image caption',true)})),
+        actions: arr(p.actions,'actions',12).map(a=>{
+          if (!Number.isInteger(a.target) || a.target < 0 || a.target >= count) throw new Error('Invalid navigation target');
+          return {title:str(a.title,'action'),target:a.target};
+        })
+      };
+    })
+  };
+}
+
+
+
+/** Mounts within React or any DOM container. State is memory-only. */
+function mountDiscovery(container) {
+  let deck = validateDeck(STARTER_DECK), panel = 0, notes = false, present = false, imported = false;
+  let selected = new Map(), status = '', error = false, destroyed = false;
+  let fileRevision = 0;
+  const controller = new AbortController();
+  const el = (tag, text, cls) => {
+    const e = document.createElement(tag);
+    if (text != null) e.textContent = text;
+    if (cls) e.className = cls;
+    return e;
+  };
+  const button = (text, click, cls) => {
+    const b = el('button', text, cls); b.type='button';
+    b.addEventListener('click', click); return b;
+  };
+  const root = el('div',null,'inertis-discovery');
+  root.tabIndex = -1; container.append(root);
+  const go = (i) => { if (i>=0 && i<deck.panels.length) { panel=i; render(true); } };
+  const toggle = (key, choice, b) => {
+    const token=key+'|'+choice;
+    if(selected.has(token))selected.delete(token);else selected.set(token,true);
+    b.setAttribute('aria-pressed',String(selected.has(token)));
+  };
+  function setStatus(message, isError=false) {
+    status=message; error=isError;
+    const target=root.querySelector('.d-status');
+    if(target){target.textContent=status;target.dataset.error=String(error);}
+  }
+  function newSession() {
+    fileRevision++; panel=0; selected.clear(); notes=false; setStatus('Session choices cleared.'); render(true);
+  }
+  function confirmReset(unload=false) {
+    const dialog=el('dialog',null,'d-confirm');
+    const title=el('h2',unload?'Unload private session?':'Reset this session?');
+    title.id='discovery-reset-title';dialog.setAttribute('aria-labelledby',title.id);
+    dialog.append(title,el('p',unload?'The imported session pack and all choices will be removed from memory.':'This clears all selected choices and returns to the first panel.'));
+    const actions=el('div');
+    actions.append(button('Cancel',()=>dialog.close()),button(unload?'Unload':'Reset',()=>{
+      if(unload){deck=validateDeck(STARTER_DECK);imported=false;}
+      dialog.close();newSession();
+    }));
+    dialog.append(actions); dialog.addEventListener('close',()=>dialog.remove(),{once:true}); root.append(dialog);dialog.showModal();
+  }
+  async function readFile(file) {
+    if(!file)return;
+    const revision=++fileRevision;
+    if(file.size>12_000_000){setStatus('The session pack is larger than 12 MB.',true);return;}
+    try{
+      const candidate=validateDeck(JSON.parse(await file.text()));
+      if(destroyed||revision!==fileRevision)return;
+      deck=candidate;imported=true;panel=0;selected.clear();notes=false;
+      status='Private pack loaded locally. Nothing has been uploaded.';error=false;
+      render(true);
+    }catch(e){if(!destroyed&&revision===fileRevision)setStatus(e instanceof Error?e.message:'Unable to read the session pack.',true);}
+  }
+  async function togglePresentation() {
+    present=!present;
+    if(present){
+      notes=false;render(true);
+      try{if(root.requestFullscreen)await root.requestFullscreen();else setStatus('Presentation view is active; full-screen is unavailable.');}
+      catch{setStatus('Presentation view is active; full-screen is unavailable.');}
+    }else{
+      if(document.fullscreenElement===root)await document.exitFullscreen().catch(()=>{});
+      render(true);
+    }
+  }
+  function render(focus=false) {
+    root.classList.toggle('d-present',present);
+    root.replaceChildren();
+    const current=deck.panels[panel];
+    const bar=el('header',null,'d-appbar');
+    const brand=el('div',null,'d-brand');brand.append(el('span','</>','d-mark'));
+    brand.firstChild.setAttribute('aria-hidden','true');
+    const brandText=el('div');brandText.append(el('strong',deck.title),el('span',deck.presenter||'Self-contained creative session'));brand.append(brandText);
+    const tools=el('div',null,'d-tools');
+    const file=el('input');file.type='file';file.accept='.json,application/json';file.hidden=true;file.addEventListener('change',()=>readFile(file.files?.[0]));
+    tools.append(file,button('Load session pack',()=>file.click(),'d-present-hide'));
+    if(imported)tools.append(button('Unload pack',()=>confirmReset(true),'d-present-hide'));
+    const noteButton=button(notes?'Hide notes':'Presenter notes',()=>{notes=!notes;render();},'d-present-hide');noteButton.setAttribute('aria-pressed',String(notes));
+    tools.append(noteButton,button('Reset',()=>confirmReset(),'d-present-hide'),button(present?'Exit presentation':'Present',togglePresentation));
+    bar.append(brand,tools);root.append(bar);
+    const msg=el('p',status,'d-status');msg.dataset.error=String(error);msg.setAttribute('role','status');root.append(msg);
+    const layout=el('div',null,'d-layout');
+    const index=el('nav',null,'d-index');index.setAttribute('aria-label','Session panels');index.append(el('h2','Session panels'));
+    deck.panels.forEach((p,i)=>{
+      const b=button(null,()=>go(i));
+      b.append(el('span',String(i+1).padStart(2,'0')),el('strong',p.title));
+      if(i===panel)b.setAttribute('aria-current','step');index.append(b);
+    });
+    const main=el('main',null,'d-main');
+    main.append(el('div',current.group,'d-kicker'));
+    const h=el('h1',current.title);h.tabIndex=-1;main.append(h);
+    if(current.intro)main.append(el('p',current.intro,'d-intro'));
+    if(current.cards.length){
+      const cards=el('section',null,'d-cards');cards.setAttribute('aria-label','Panel topics');
+      for(const c of current.cards){
+        const card = c.target==null?el('article',null,'d-card'):button('',()=>go(c.target),'d-card');
+        if(c.target==null)card.append(el('h2',c.title),el('p',c.text));
+        else {
+          const header=el('span',c.title+' →'); header.style.cssText='display:block;background:#1a3850;border-bottom:1px solid #304961;font-weight:700;padding:13px 16px;color:#9cefff';
+          const info=el('span',c.text);info.style.cssText='display:block;padding:16px;color:#b7cbdc';card.append(header,info);
+        }
+        cards.append(card);
+      }main.append(cards);
+    }
+    if(current.choices.length){
+      const choices=el('section',null,'d-choices');choices.setAttribute('aria-label','Optional choices');
+      current.choices.forEach((c,i)=>{
+        const key=panel+':choice:'+i;
+        const b=button(c,()=>toggle(key,c,b));b.setAttribute('aria-pressed',String(selected.has(key+'|'+c)));choices.append(b);
+      });main.append(choices);
+    }
+    if(current.prompts.length){
+      const prompts=el('section',null,'d-prompts');prompts.setAttribute('aria-label','Create an idea');
+      current.prompts.forEach((p,j)=>{
+        const card=el('section',null,'d-prompt');card.append(el('h2',p.title));
+        p.choices.forEach((c,i)=>{
+          const key=panel+':prompt:'+j+':'+i;
+          const b=button(c,()=>toggle(key,c,b));b.setAttribute('aria-pressed',String(selected.has(key+'|'+c)));card.append(b);
+        });prompts.append(card);
+      });main.append(prompts);
+    }
+    if(current.images.length){
+      const gallery=el('section',null,'d-images');gallery.setAttribute('aria-label','Portfolio examples');
+      current.images.forEach(img=>{
+        const f=el('figure');const image=el('img');image.src=img.src;image.alt=img.alt;f.append(image);
+        if(img.caption)f.append(el('figcaption',img.caption));gallery.append(f);
+      });main.append(gallery);
+    }
+    if(current.footer)main.append(el('p',current.footer,'d-foot'));
+    if(current.actions.length){
+      const actions=el('div',null,'d-actions');current.actions.forEach(a=>actions.append(button(a.title,()=>go(a.target))));main.append(actions);
+    }
+    if(notes&&!present){const note=el('aside',null,'d-notes');note.append(el('h2','Presenter notes'),el('p',current.notes||'No notes for this panel.'));main.append(note);}
+    layout.append(index,main);root.append(layout);
+    const bottom=el('footer',null,'d-bottom');
+    const back=button('← Previous',()=>go(panel-1));back.disabled=panel===0;
+    const middle=el('div', (panel+1)+' of '+deck.panels.length);middle.setAttribute('aria-live','polite');
+    const next=button('Next →',()=>go(panel+1),'d-next');next.disabled=panel===deck.panels.length-1;
+    bottom.append(back,middle,next);root.append(bottom);
+    if(focus){h.focus({preventScroll:true}); if(root.scrollIntoView)root.scrollIntoView({block:'start',behavior:'instant'});}
+  }
+  root.addEventListener('keydown',e=>{
+    if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.target.closest('dialog,input,textarea,select,button,[contenteditable]'))return;
+    if(e.key==='ArrowRight'){e.preventDefault();go(panel+1);}
+    if(e.key==='ArrowLeft'){e.preventDefault();go(panel-1);}
+  },{signal:controller.signal});
+  document.addEventListener('fullscreenchange',()=>{
+    if(present&&!document.fullscreenElement){present=false;render();}
+  },{signal:controller.signal});
+  render();
+  return ()=>{destroyed=true;fileRevision++;controller.abort();selected.clear();deck=validateDeck(STARTER_DECK);if(document.fullscreenElement===root)document.exitFullscreen().catch(()=>{});root.remove();};
+}
+
+mountDiscovery(document.getElementById("discovery"));</script></body></html>
