@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "contributionPath": "/#/support-development",
+  "contactPath": "/#/contact",
+  "optional": true,
+  "accountRequired": false,
+  "provider": {
+    "name": "Gumroad",
+    "scope": "Creator Suite",
+    "url": "https://inertisstudiosltd.gumroad.com/l/InertisCreatorSuite"
+  }
+}
