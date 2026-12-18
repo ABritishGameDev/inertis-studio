@@ -6,8 +6,8 @@
       "name": "Inertis NodeTrace",
       "platform": "Windows",
       "status": "In development",
-      "page": "/#/software/nodetrace",
-      "downloadPage": "/#/software/nodetrace/download",
+      "page": "/software/nodetrace/",
+      "downloadPage": "/software/nodetrace/download/",
       "available": false,
       "release": null
     },
@@ -16,8 +16,8 @@
       "name": "Inertis Voice Studio",
       "platform": "Windows",
       "status": "In development",
-      "page": "/#/software/voice-studio",
-      "downloadPage": "/#/software/voice-studio/download",
+      "page": "/software/voice-studio/",
+      "downloadPage": "/software/voice-studio/download/",
       "available": false,
       "release": null
     },
