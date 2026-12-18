@@ -420,3 +420,14 @@ code, pre, .inertis-mono {
   .suite .company-nav nav { grid-template-columns: 1fr 1fr; }
   .suite h1 { font-size: 2rem; }
 }
+/* V3 shared creative/technical editorial presentation. */
+.suite{--bg-obsidian:#0a0b0c;--bg-deep:#111315;--bg-panel:#17191c;--border-subtle:#2c3033;--muted:#b9bdc3}
+.suite .company-width{width:min(calc(100% - 96px),1400px)}
+.suite .company-nav{background:#0a0b0c;border-color:#2c3033}
+.suite .company-nav nav{padding-block:16px}
+.suite .suite-hero h1{letter-spacing:-.065em;line-height:1.05}
+.suite .suite-heading h1{font-size:clamp(2.8rem,5vw,4.8rem);letter-spacing:-.065em}
+.suite .company-button,.suite figure img,.suite .company-grid article,.suite .suite-panel,.suite details,.suite .docs-layout nav{border-radius:6px}
+.suite .suite-section{border-color:#303337}
+.suite .company-footer{background:#0a0b0c}
+@media(max-width:760px){.suite .company-width{width:calc(100% - 36px)}}
