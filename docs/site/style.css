@@ -588,6 +588,19 @@ code, pre, .inertis-mono {
 .inertis-page:has(.v3-nav) .inertis-btn-primary{box-shadow:none}
 @media(max-width:760px){.v31-split,.v31-community-work,.v31-editorial,.v31-news-feature{grid-template-columns:1fr}.v31-form-panel{padding:20px}.v31-community-work>a>div{padding:18px}}
 
+/* GitHub Releases download details */
+.v2-release-facts{display:grid;gap:.6rem;margin:1.25rem 0}
+.v2-release-facts div{display:grid;grid-template-columns:minmax(8rem,12rem) 1fr;gap:1rem;border-bottom:1px solid #1e2230;padding-bottom:.6rem}
+.v2-release-facts dt{color:#9aa3b5}
+.v2-release-facts dd{margin:0;overflow-wrap:anywhere}
+.v2-preview-release{margin-top:1.5rem;border:1px solid #1e2230;border-radius:8px;padding:1rem;background:#0b0e14}
+.v2-preview-release summary{cursor:pointer;font-weight:700}
+.v2-release-history{list-style:none;padding:0;display:grid;gap:1.5rem}
+.v2-release-history li{border:1px solid #1e2230;border-radius:8px;padding:1.25rem;background:#0b0e14}
+@media (max-width:640px){.v2-release-facts div{grid-template-columns:1fr;gap:.2rem}}
+.v2-install-steps{display:grid;gap:.5rem;padding-left:1.25rem}
+.v2-donation-note{color:#9aa3b5;font-size:.92rem}
+
 .inertis-education{background:#07090e;color:#f4f5f7;max-width:1450px;width:100%;margin:auto;padding:clamp(28px,5vw,72px);font-family:inherit;line-height:1.65}
 .inertis-education .edu-label{color:#bcf800;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 .inertis-education h1{font-size:clamp(2.8rem,7vw,6rem);line-height:1.04;letter-spacing:-.045em;margin:16px 0}

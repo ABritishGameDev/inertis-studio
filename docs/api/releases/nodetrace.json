@@ -1,5 +1,9 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "productId": "nodetrace",
-  "release": null
+  "source": "github-releases",
+  "repository": "ABritishGameDev/inertis-nodetrace-releases",
+  "release": null,
+  "preview": null,
+  "history": []
 }

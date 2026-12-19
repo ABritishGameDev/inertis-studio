@@ -1,5 +1,9 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "productId": "voice-studio",
-  "release": null
+  "source": "github-releases",
+  "repository": null,
+  "release": null,
+  "preview": null,
+  "history": []
 }

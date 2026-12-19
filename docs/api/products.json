@@ -9,7 +9,8 @@
       "page": "/software/nodetrace/",
       "downloadPage": "/software/nodetrace/download/",
       "available": false,
-      "release": null
+      "release": null,
+      "preview": null
     },
     {
       "id": "voice-studio",
@@ -19,7 +20,8 @@
       "page": "/software/voice-studio/",
       "downloadPage": "/software/voice-studio/download/",
       "available": false,
-      "release": null
+      "release": null,
+      "preview": null
     },
     {
       "id": "creator-suite",
@@ -29,7 +31,8 @@
       "page": "/create/",
       "downloadPage": "/create/download/",
       "available": false,
-      "release": null
+      "release": null,
+      "preview": null
     }
   ]
 }
