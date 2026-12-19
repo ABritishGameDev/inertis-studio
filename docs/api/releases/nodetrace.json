@@ -4,6 +4,30 @@
   "source": "github-releases",
   "repository": "ABritishGameDev/inertis-nodetrace-releases",
   "release": null,
-  "preview": null,
-  "history": []
+  "preview": {
+    "version": "1.0-rc18",
+    "tag": "v1.0-rc18",
+    "channel": "preview",
+    "publishedAt": "2026-12-19T14:16:39Z",
+    "installer": "NodeTrace_Setup.exe",
+    "bytes": 308558916,
+    "sha256": "8adf813ed293f10f1f090a04438137d004dc9937acb73a58ff6373cfa69bae98",
+    "signatureStatus": "Not code-signed yet. Installers will be signed closer to full release.",
+    "downloadUrl": "https://github.com/ABritishGameDev/inertis-nodetrace-releases/releases/download/v1.0-rc18/NodeTrace_Setup.exe",
+    "releaseNotesUrl": "https://github.com/ABritishGameDev/inertis-nodetrace-releases/releases/tag/v1.0-rc18"
+  },
+  "history": [
+    {
+      "version": "1.0-rc18",
+      "tag": "v1.0-rc18",
+      "channel": "preview",
+      "publishedAt": "2026-12-19T14:16:39Z",
+      "installer": "NodeTrace_Setup.exe",
+      "bytes": 308558916,
+      "sha256": "8adf813ed293f10f1f090a04438137d004dc9937acb73a58ff6373cfa69bae98",
+      "signatureStatus": "Not code-signed yet. Installers will be signed closer to full release.",
+      "downloadUrl": "https://github.com/ABritishGameDev/inertis-nodetrace-releases/releases/download/v1.0-rc18/NodeTrace_Setup.exe",
+      "releaseNotesUrl": "https://github.com/ABritishGameDev/inertis-nodetrace-releases/releases/tag/v1.0-rc18"
+    }
+  ]
 }
