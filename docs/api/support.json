@@ -5,8 +5,8 @@
   "optional": true,
   "accountRequired": false,
   "provider": {
-    "name": "Gumroad",
-    "scope": "Creator Suite",
-    "url": "https://inertisstudiosltd.gumroad.com/l/InertisCreatorSuite"
+    "name": "Ko-fi",
+    "scope": "All Inertis software",
+    "url": "https://ko-fi.com/inertisstudios"
   }
 }

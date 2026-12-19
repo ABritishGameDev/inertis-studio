@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "productId": "folio",
+  "source": "github-releases",
+  "repository": "ABritishGameDev/inertis-folio-releases",
+  "release": null,
+  "preview": {
+    "version": "0.6.2",
+    "tag": "v0.6.2",
+    "channel": "preview",
+    "publishedAt": "2026-12-19T15:34:18Z",
+    "installer": "InertisFolio-0.6.2-Setup.exe",
+    "bytes": 16075410,
+    "sha256": "cdccd553270b688ca760691831296485ad0bb91f1030979098c524b1bcbd2ccc",
+    "signatureStatus": "Not code-signed yet. Installers will be signed closer to full release.",
+    "downloadUrl": "https://github.com/ABritishGameDev/inertis-folio-releases/releases/download/v0.6.2/InertisFolio-0.6.2-Setup.exe",
+    "releaseNotesUrl": "https://github.com/ABritishGameDev/inertis-folio-releases/releases/tag/v0.6.2"
+  },
+  "history": [
+    {
+      "version": "0.6.2",
+      "tag": "v0.6.2",
+      "channel": "preview",
+      "publishedAt": "2026-12-19T15:34:18Z",
+      "installer": "InertisFolio-0.6.2-Setup.exe",
+      "bytes": 16075410,
+      "sha256": "cdccd553270b688ca760691831296485ad0bb91f1030979098c524b1bcbd2ccc",
+      "signatureStatus": "Not code-signed yet. Installers will be signed closer to full release.",
+      "downloadUrl": "https://github.com/ABritishGameDev/inertis-folio-releases/releases/download/v0.6.2/InertisFolio-0.6.2-Setup.exe",
+      "releaseNotesUrl": "https://github.com/ABritishGameDev/inertis-folio-releases/releases/tag/v0.6.2"
+    }
+  ]
+}
