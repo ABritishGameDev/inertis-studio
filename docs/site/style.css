@@ -601,6 +601,42 @@ code, pre, .inertis-mono {
 .v2-install-steps{display:grid;gap:.5rem;padding-left:1.25rem}
 .v2-donation-note{color:#9aa3b5;font-size:.92rem}
 
+/* Shared download layout: used by every product download page, main site and Creator Suite. */
+.dl-layout{line-height:1.6;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;align-items:start;margin:8px 0 40px;color:var(--muted,#b3bdca)}
+.dl-main,.dl-aside{min-width:0;display:grid;gap:28px}
+.dl-layout h2{color:var(--text-primary,#f4f5f7);margin:0}
+.dl-card{background:var(--bg-deep,#111315);border:1px solid var(--border-subtle,#1e2230);border-radius:12px;padding:28px}
+.dl-label{font:600 .76rem/1.55 'JetBrains Mono',monospace;letter-spacing:.095em;text-transform:uppercase;color:var(--accent-lime,#c6ff1a);margin-bottom:10px}
+.dl-card h2{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.15}
+.dl-layout .dl-card .dl-intro{margin:12px 0 0}
+.dl-notice{margin:20px 0 0;padding:14px 16px;border-left:3px solid var(--accent-lime,#c6ff1a);background:rgba(255,255,255,.03);border-radius:0 8px 8px 0}
+.dl-notice strong{color:var(--text-primary,#f4f5f7);display:block;margin-bottom:4px}
+.dl-notice p{margin:0}
+.dl-facts{display:grid;margin:20px 0 0}
+.dl-facts div{display:grid;grid-template-columns:8.5rem 1fr;gap:1rem;border-bottom:1px solid var(--border-subtle,#1e2230);padding:.6rem 0}
+.dl-facts dt{color:#9aa3b5}
+.dl-facts dd{margin:0;color:var(--text-primary,#f4f5f7);overflow-wrap:anywhere}
+.dl-facts code{font-size:.85rem}
+.dl-actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 0}
+.dl-note{margin:12px 0 0;font-size:.9rem;color:#9aa3b5}
+.dl-note p{margin:0}
+.dl-note a,.dl-links a{color:var(--accent-lime,#c6ff1a)}
+.dl-card details{margin:20px 0 0;border-top:1px solid var(--border-subtle,#1e2230);padding-top:16px}
+.dl-card summary{cursor:pointer;color:var(--text-primary,#f4f5f7)}
+.dl-steps h2,.dl-aside h2{font-size:1.25rem;margin-bottom:12px}
+.dl-steps ol{display:grid;gap:.6rem;padding-left:1.25rem;margin:0}
+.dl-aside>section{border-top:1px solid var(--border-subtle,#1e2230);padding-top:20px}
+.dl-aside>section:first-child{border-top:0;padding-top:0}
+.dl-aside p{margin:0}
+.dl-aside p+p{margin-top:10px}
+.dl-aside dl{display:grid;margin:0}
+.dl-aside dl div{border-bottom:1px solid var(--border-subtle,#1e2230);padding:.5rem 0}
+.dl-aside dt{color:#9aa3b5;font-size:.85rem}
+.dl-aside dd{margin:0;color:var(--text-primary,#f4f5f7)}
+.dl-links{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+@media(max-width:860px){.dl-layout{grid-template-columns:1fr}}
+@media(max-width:560px){.dl-card{padding:20px}.dl-facts div{grid-template-columns:1fr;gap:.15rem}}
+
 .inertis-education{background:#07090e;color:#f4f5f7;max-width:1450px;width:100%;margin:auto;padding:clamp(28px,5vw,72px);font-family:inherit;line-height:1.65}
 .inertis-education .edu-label{color:#bcf800;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 .inertis-education h1{font-size:clamp(2.8rem,7vw,6rem);line-height:1.04;letter-spacing:-.045em;margin:16px 0}
