@@ -601,7 +601,7 @@ code, pre, .inertis-mono {
 .v2-install-steps{display:grid;gap:.5rem;padding-left:1.25rem}
 .v2-donation-note{color:#9aa3b5;font-size:.92rem}
 
-/* Shared download layout: used by every product download page, main site and Creator Suite. */
+/* Shared download layout: used by every product download page. */
 .dl-layout{line-height:1.6;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;align-items:start;margin:8px 0 40px;color:var(--muted,#b3bdca)}
 .dl-main,.dl-aside{min-width:0;display:grid;gap:28px}
 .dl-layout h2{color:var(--text-primary,#f4f5f7);margin:0}
@@ -637,18 +637,6 @@ code, pre, .inertis-mono {
 @media(max-width:860px){.dl-layout{grid-template-columns:1fr}}
 @media(max-width:560px){.dl-card{padding:20px}.dl-facts div{grid-template-columns:1fr;gap:.15rem}}
 
-/* Navigation on pages pre-rendered without JavaScript (StaticSiteNav). */
-.static-nav .company-menu>summary{display:flex;align-items:center;gap:6px;cursor:pointer;list-style:none;white-space:nowrap}
-.static-nav .company-menu>summary::-webkit-details-marker{display:none}
-.static-nav .company-menu>summary:hover,.static-nav .company-menu[open]>summary,.static-nav .company-menu>summary.active{color:var(--accent-lime)}
-.static-nav .static-nav-check{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
-.static-nav .static-nav-check:focus-visible+.company-toggle{outline:2px solid var(--accent-lime);outline-offset:2px}
-.static-nav .company-toggle{cursor:pointer}
-@media(max-width:1290px){
- .static-nav .static-nav-check:checked~.company-links{display:flex;flex-direction:column;align-items:stretch;gap:3px}
- .static-nav .company-menu>summary{width:100%;padding:11px 0;justify-content:space-between}
-}
-
 /* Longer product guides and FAQs (product Documentation and Support tabs). */
 .v2-guide-nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 24px;font-size:.9rem}
 .v2-guide-nav a{color:var(--accent-lime)}
@@ -660,13 +648,6 @@ code, pre, .inertis-mono {
 .v2-faq summary{cursor:pointer;font-weight:600;color:var(--text-primary)}
 .v2-faq details p{margin:10px 0 0}
 
-/* Creator Suite policy pages. */
-.v2-legal{max-width:820px}
-.v2-legal h2{margin:32px 0 12px}
-.v2-legal p+p{margin-top:12px}
-.v2-legal ul{padding-left:1.25rem;display:grid;gap:8px}
-.v2-legal a{color:var(--accent-lime);text-decoration:underline;text-underline-offset:3px}
-.v2-legal-note{padding:14px 16px;border-left:3px solid var(--accent-lime);background:rgba(255,255,255,.03);border-radius:0 8px 8px 0;color:var(--text-primary)}
 .v2-small-print{color:#9aa3b5;font-size:.85rem;margin-top:24px}.v2-small-print a{color:var(--accent-lime);text-decoration:underline}
 
 .inertis-education{background:#07090e;color:#f4f5f7;max-width:1450px;width:100%;margin:auto;padding:clamp(28px,5vw,72px);font-family:inherit;line-height:1.65}
