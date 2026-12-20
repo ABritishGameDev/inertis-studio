@@ -5,7 +5,7 @@
       "id": "nodetrace",
       "name": "Inertis NodeTrace",
       "platform": "Windows",
-      "status": "Release candidate",
+      "status": "Public preview",
       "page": "/software/nodetrace/",
       "downloadPage": "/software/nodetrace/download/",
       "available": true,
@@ -17,7 +17,6 @@
         "publishedAt": "2026-12-19T14:16:39Z",
         "installer": "NodeTrace_Setup.exe",
         "bytes": 308558916,
-        "sha256": "8adf813ed293f10f1f090a04438137d004dc9937acb73a58ff6373cfa69bae98",
         "signatureStatus": "Not code-signed yet. Installers will be signed closer to full release.",
         "downloadUrl": "https://github.com/ABritishGameDev/inertis-nodetrace-releases/releases/download/v1.0-rc18/NodeTrace_Setup.exe",
         "releaseNotesUrl": "https://github.com/ABritishGameDev/inertis-nodetrace-releases/releases/tag/v1.0-rc18"
@@ -35,28 +34,6 @@
       "preview": null
     },
     {
-      "id": "creator-suite",
-      "name": "Inertis Creator Suite",
-      "platform": "Windows",
-      "status": "Public preview",
-      "page": "/software/creator-suite/",
-      "downloadPage": "/software/creator-suite/download/",
-      "available": true,
-      "release": null,
-      "preview": {
-        "version": "9.0.0",
-        "tag": "v9.0.0-preview",
-        "channel": "preview",
-        "publishedAt": "2026-12-19T15:34:08Z",
-        "installer": "InertisCreatorSuite-9.0.0-Preview-Setup.exe",
-        "bytes": 73295587,
-        "sha256": "0d451c3259ed508cb6cec32298a0af3509069dea8d21d25c4566f814932b1724",
-        "signatureStatus": "Not code-signed yet. Installers will be signed closer to full release.",
-        "downloadUrl": "https://github.com/ABritishGameDev/inertis-creator-suite-releases/releases/download/v9.0.0-preview/InertisCreatorSuite-9.0.0-Preview-Setup.exe",
-        "releaseNotesUrl": "https://github.com/ABritishGameDev/inertis-creator-suite-releases/releases/tag/v9.0.0-preview"
-      }
-    },
-    {
       "id": "folio",
       "name": "Inertis Folio",
       "platform": "Windows",
@@ -72,7 +49,6 @@
         "publishedAt": "2026-12-19T15:34:18Z",
         "installer": "InertisFolio-0.6.2-Setup.exe",
         "bytes": 16075410,
-        "sha256": "cdccd553270b688ca760691831296485ad0bb91f1030979098c524b1bcbd2ccc",
         "signatureStatus": "Not code-signed yet. Installers will be signed closer to full release.",
         "downloadUrl": "https://github.com/ABritishGameDev/inertis-folio-releases/releases/download/v0.6.2/InertisFolio-0.6.2-Setup.exe",
         "releaseNotesUrl": "https://github.com/ABritishGameDev/inertis-folio-releases/releases/tag/v0.6.2"
