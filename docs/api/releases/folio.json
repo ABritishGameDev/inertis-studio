@@ -5,27 +5,27 @@
   "repository": "ABritishGameDev/inertis-folio-releases",
   "release": null,
   "preview": {
-    "version": "0.6.2",
-    "tag": "v0.6.2",
+    "version": "0.6.3",
+    "tag": "v0.6.3",
     "channel": "preview",
-    "publishedAt": "2026-12-19T15:34:18Z",
-    "installer": "InertisFolio-0.6.2-Setup.exe",
-    "bytes": 16075410,
+    "publishedAt": "2026-12-20T01:51:17Z",
+    "installer": "InertisFolio-0.6.3-Setup.exe",
+    "bytes": 16077302,
     "signatureStatus": "Not code-signed yet. Installers will be signed closer to full release.",
-    "downloadUrl": "https://github.com/ABritishGameDev/inertis-folio-releases/releases/download/v0.6.2/InertisFolio-0.6.2-Setup.exe",
-    "releaseNotesUrl": "https://github.com/ABritishGameDev/inertis-folio-releases/releases/tag/v0.6.2"
+    "downloadUrl": "https://github.com/ABritishGameDev/inertis-folio-releases/releases/download/v0.6.3/InertisFolio-0.6.3-Setup.exe",
+    "releaseNotesUrl": "https://github.com/ABritishGameDev/inertis-folio-releases/releases/tag/v0.6.3"
   },
   "history": [
     {
-      "version": "0.6.2",
-      "tag": "v0.6.2",
+      "version": "0.6.3",
+      "tag": "v0.6.3",
       "channel": "preview",
-      "publishedAt": "2026-12-19T15:34:18Z",
-      "installer": "InertisFolio-0.6.2-Setup.exe",
-      "bytes": 16075410,
+      "publishedAt": "2026-12-20T01:51:17Z",
+      "installer": "InertisFolio-0.6.3-Setup.exe",
+      "bytes": 16077302,
       "signatureStatus": "Not code-signed yet. Installers will be signed closer to full release.",
-      "downloadUrl": "https://github.com/ABritishGameDev/inertis-folio-releases/releases/download/v0.6.2/InertisFolio-0.6.2-Setup.exe",
-      "releaseNotesUrl": "https://github.com/ABritishGameDev/inertis-folio-releases/releases/tag/v0.6.2"
+      "downloadUrl": "https://github.com/ABritishGameDev/inertis-folio-releases/releases/download/v0.6.3/InertisFolio-0.6.3-Setup.exe",
+      "releaseNotesUrl": "https://github.com/ABritishGameDev/inertis-folio-releases/releases/tag/v0.6.3"
     }
   ]
 }
